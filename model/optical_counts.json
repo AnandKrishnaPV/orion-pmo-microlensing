@@ -1,0 +1,18 @@
+{
+ "darioT3": {
+  "n_in": 472,
+  "n_in_M1_ge008": 390,
+  "n_in_M1_lt008": 45,
+  "n_in_M1_nan": 37,
+  "n_in_M2_ge008": 454,
+  "n_in_M2_lt008": 9,
+  "n_in_M2_nan": 9
+ },
+ "hill97": {
+  "n_in": 645,
+  "n_in_nonmember_pm": 11,
+  "n_in_M_ge008": 336,
+  "n_in_M_lt008": 3,
+  "n_in_M_nan": 306
+ }
+}

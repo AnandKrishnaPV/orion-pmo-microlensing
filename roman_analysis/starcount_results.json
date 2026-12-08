@@ -1,0 +1,40 @@
+{
+ "area_hull_arcmin2": 88.70981795325692,
+ "area_covered_arcmin2": 71.12820333064046,
+ "roman": {
+  "faint_part": {
+   "n_in": 2887,
+   "MK5.4": 625,
+   "MK5.4_nocolour_bright": 104,
+   "MK5.7": 689,
+   "MK5.7_nocolour_bright": 106,
+   "MK6.0": 770,
+   "MK6.0_nocolour_bright": 106,
+   "n_no_colour": 614
+  },
+  "vision_bright_K_lt_11p5": 399,
+  "N_star_MK5.4": 1024,
+  "N_star_MK5.7": 1088,
+  "N_star_MK6.0": 1169,
+  "N_star_MK5.4_incl_nocolour": 1128,
+  "N_star_MK5.7_incl_nocolour": 1194,
+  "N_star_MK6.0_incl_nocolour": 1275
+ },
+ "vision_same_area_HKmethod": {
+  "n_in": 1145,
+  "MK5.4": 705,
+  "MK5.4_nocolour_bright": 126,
+  "MK5.7": 722,
+  "MK5.7_nocolour_bright": 133,
+  "MK6.0": 741,
+  "MK6.0_nocolour_bright": 140,
+  "n_no_colour": 282
+ },
+ "match": {
+  "n_roman": 2887,
+  "n_vision": 1083,
+  "n_matched": 693,
+  "median_K_roman_minus_vision": 0.030300000000000438,
+  "vision_K_lt_14_recovered": 0.5352286773794809
+ }
+}
